@@ -1,0 +1,20 @@
+{
+  "name": "pygdbmi",
+  "package": "pygdbmi",
+  "version": "1.0.0",
+  "title": "مكتبة pygdbmi — مكتبة pygdbmi للغة APL للغة APL",
+  "description": "مكتبة pygdbmi للغة APL. كلمات عربية للغة APL تلف حزمة pygdbmi.",
+  "entry": "pygdbmi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pygdbmi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pygdbmi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pygdbmi"
+}
