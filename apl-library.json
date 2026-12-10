@@ -3,7 +3,7 @@
  "package": "pygdbmi",
  "version": "1.0.0",
  "title": "مكتبة pygdbmi للغة APL",
- "description": "مكتبة pygdbmi للغة APL. كلمات عربية للغة APL تلف حزمة pygdbmi.",
+ "description": "قراءة مخرجات مصحّح gdb بأسماء عربية: الأوامر والتحكّم والتلوين.",
  "entry": "pygdbmi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
